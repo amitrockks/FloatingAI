@@ -182,7 +182,9 @@ Issues and pull requests are welcome.
 
 ## License
 
-MIT. See `LICENSE`. Replace this section if you choose a different license.
+Copyright (c) 2026 amitrockks. All Rights Reserved.
+
+This software and its source code are proprietary and confidential. Unauthorized copying, modification, distribution, or use of this software, via any medium, is strictly prohibited without the express written permission of the copyright holder.
 
 ## Disclaimer
 
