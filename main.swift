@@ -37,7 +37,7 @@ final class ChatModel: ObservableObject {
         didSet { UserDefaults.standard.set(apiKey, forKey: "geminiKey") }
     }
     // Change this if Google renames/retires the model.
-    @Published var modelName: String = UserDefaults.standard.string(forKey: "geminiModel") ?? "gemini-2.5-flash" {
+    @Published var modelName: String = UserDefaults.standard.string(forKey: "geminiModel") ?? "gemini-4-hydrogen" {
         didSet { UserDefaults.standard.set(modelName, forKey: "geminiModel") }
     }
 
